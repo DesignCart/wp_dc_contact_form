@@ -112,9 +112,9 @@
 </ul>
 <h2>Documentation and article</h2>
 <p>Read the full article and setup guide here:</p>
-<p>👉 <a href="https://www.designcart.pl/laboratorium/322-formularz-kontaktowy-w-wordpress-prosty-i-darmowy-plugin.html?utm_source=chatgpt.com">Design Cart Contact Form documentation and tutorial</a></p>
+<p>👉 <a href="https://www.designcart.pl/laboratorium/322-formularz-kontaktowy-w-wordpress-prosty-i-darmowy-plugin.html">Design Cart Contact Form documentation and tutorial</a></p>
 <h2>Author</h2>
 <p>Created by:</p>
-<p>👉 <a href="https://www.designcart.pl/pawel-nosko.html?utm_source=chatgpt.com">Paweł Nosko &mdash; Design Cart</a></p>
+<p>👉 <a href="https://www.designcart.pl/pawel-nosko.html">Paweł Nosko &mdash; Design Cart</a></p>
 <h2>License</h2>
 <p>Free to use and modify.</p>
